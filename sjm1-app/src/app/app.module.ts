@@ -42,6 +42,8 @@ import { SggrfkcsFormComponent } from './sggrfkcs-form.component';
 import { BedsideRiskCardComponent } from './bedside-risk-card.component';
 import { HlmbFormComponent } from './hlmb-form.component';
 import { ArchiveButtonComponent } from './archive-button.component';
+import { AssessmentPendingComponent } from './assessment-pending.component';
+import { AssessmentPendingService } from './assessment-pending.service';
 import { routes } from './app.routes';
 
 @NgModule({
@@ -74,6 +76,7 @@ import { routes } from './app.routes';
     SggrfkcsFormComponent,
     BedsideRiskCardComponent,
     HlmbFormComponent,
+    AssessmentPendingComponent,
     PrintPageMultiSelectComponent,
     IcuFormViewerComponent,
     DomSafePipe,
@@ -85,7 +88,7 @@ import { routes } from './app.routes';
     FormsModule,
     RouterModule.forRoot(routes),
   ],
-  providers: [HljldFormService, HljldPdfService, HljldFormNewService, HljldPdfNewService, HandoverReportService, PrintCenterService],
+  providers: [HljldFormService, HljldPdfService, HljldFormNewService, HljldPdfNewService, HandoverReportService, PrintCenterService, AssessmentPendingService],
   bootstrap: [App],
 })
 export class AppModule {}
